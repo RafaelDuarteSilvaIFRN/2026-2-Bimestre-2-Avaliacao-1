@@ -43,21 +43,17 @@ O objetivo é encontrar códigos no formato `CH-` seguido de exatamente quatro a
 
 ![Imagem](https://github.com/user-attachments/assets/f80d2fec-3c54-4cc9-958a-8c78f2ae9930)
 
-> **Observação:** A saída do terminal do VS Code foi um sucesso, mas decidiu-se adicionar mais casos de testes para encontrar possíveis erros.
+> **Observação:** A saída do terminal do VS Code foi um sucesso, mas foi adicionado mais casos de testes para encontrar possíveis erros.
 
 ---
 
 ## 5. Adicionando Mais Casos de Teste
 
-```python
-<img width="466" height="451" alt="a" src="https://github.com/user-attachments/assets/79fb0f85-550f-41d9-a14d-aadf3e549668" />
-```
+![Imagem](https://github.com/user-attachments/assets/79fb0f85-550f-41d9-a14d-aadf3e549668)
 
 **Saída obtida:**
 
-```text
-<img width="850" height="107" alt="b" src="https://github.com/user-attachments/assets/8b39e3c4-75b2-47d7-b6b3-41ebf2538413" />
-```
+![Imagem](https://github.com/user-attachments/assets/8b39e3c4-75b2-47d7-b6b3-41ebf2538413)
 
 > **Observação:** A Regex não reconheceu o `"á"` como letra, pois `[A-Za-z0-9]` considera apenas letras sem acento e números.
 
@@ -85,17 +81,13 @@ Ao executar os testes em Python, foi encontrado o seguinte problema:
 
 ## 7. Código Gerado pela IA depois da Correção
 
-```python
-<img width="587" height="138" alt="c" src="https://github.com/user-attachments/assets/3a1c2e13-b932-4662-87cf-222c90694db2" />
-```
+![Imagem](https://github.com/user-attachments/assets/3a1c2e13-b932-4662-87cf-222c90694db2)
 
 > **Observação:** `[^\W_]` significa qualquer letra ou dígito Unicode, exceto `_` (diferente de `\w`, que inclui `_`, e de `[A-Za-z0-9]`, que ignora acentos). Se quiser bloquear `_` também, use `\w` (em vez de `[^\W_]`). *(Resumo gerado pelo próprio Gemini)*
 
 **Saída obtida:**
 
-```text
-<img width="241" height="26" alt="e" src="https://github.com/user-attachments/assets/cfe0d54d-3fcf-4db0-8ed2-b5506746ea46" />
-```
+![Imagem](https://github.com/user-attachments/assets/cfe0d54d-3fcf-4db0-8ed2-b5506746ea46)
 
 *(Resultado da refinagem: A Regex foi ajustada para reconhecer letras acentuadas. Após a correção, todos os testes passaram.)*
 
@@ -111,9 +103,7 @@ Ao executar os testes em Python, foi encontrado o seguinte problema:
 
 **Versão da Regex com `re.VERBOSE`:**
 
-```python
-<img width="523" height="170" alt="g" src="https://github.com/user-attachments/assets/7b33aae7-8470-47ec-98aa-d4ae83894ca4" />
-```
+![Imagem](https://github.com/user-attachments/assets/7b33aae7-8470-47ec-98aa-d4ae83894ca4)
 
 ### Explicação
 
