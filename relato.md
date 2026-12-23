@@ -31,23 +31,17 @@ O objetivo é encontrar códigos no formato `CH-` seguido de exatamente quatro a
 
 **IA utilizada:** Gemini
 
-```python
-<img width="750" height="182" alt="h" src="https://github.com/user-attachments/assets/e5d1540d-655b-4cee-94ee-53c0aeda3f6e" />
-```
+![Imagem 1](https://github.com/user-attachments/assets/e5d1540d-655b-4cee-94ee-53c0aeda3f6e)
 
 ---
 
 ## 4. Código de Teste e Saída Inicial
 
-```python
-<img width="734" height="497" alt="d" src="https://github.com/user-attachments/assets/a074b89d-5076-4424-a035-4a2263e856b4" />
-```
+![Imagem 2](https://github.com/user-attachments/assets/a074b89d-5076-4424-a035-4a2263e856b4)
 
 **Saída obtida:**
 
-```text
-<img width="241" height="26" alt="e" src="https://github.com/user-attachments/assets/f80d2fec-3c54-4cc9-958a-8c78f2ae9930" />
-```
+![Imagem](https://github.com/user-attachments/assets/f80d2fec-3c54-4cc9-958a-8c78f2ae9930)
 
 > **Observação:** A saída do terminal do VS Code foi um sucesso, mas decidiu-se adicionar mais casos de testes para encontrar possíveis erros.
 
