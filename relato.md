@@ -1,6 +1,8 @@
 # Validação de Códigos com Expressões Regulares em Python
 
-> Aluno: Rafael Duarte da Silva de brito
+- Professor: Leonardo Ataide Minora
+- Aluno: Rafael Duarte da Silva de brito
+- Disciplina: Sistemas Operacionais / Tads
 
 Este repositório documenta o processo de criação, teste, diagnóstico e refinamento de uma expressão regular (Regex) em Python para validar códigos no formato `CH-XXXX`, com o auxílio de Inteligência Artificial.
 
